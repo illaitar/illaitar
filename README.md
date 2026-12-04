@@ -1,18 +1,19 @@
 <h1 align="center">Hi, I'm Nikita Alutis</h1>
 
 <p align="center">
-  <b>Researcher at MSU Graphics &amp; Media Lab, Lomonosov Moscow State University</b><br>
-  Video Restoration | Benchmarks &amp; Reproducibility | Real-Time Systems
+  <b>Foundation Models Lead at Tochka · Researcher at MSU Graphics &amp; Media Lab</b><br>
+  Foundation Models | Video Restoration | Benchmarks &amp; Reproducibility | Real-Time Systems
 </p>
 
 <p align="center">
-  Motion Deblurring · Video Restoration · Real-Time Video Processing · Quality Metrics · Super-Resolution · AI-Content Forensics
+  LLMs · Speech Recognition · OCR · Motion Deblurring · Video Restoration · Quality Metrics · Super-Resolution · AI-Content Forensics
 </p>
 
 ---
 
 ## About Me
 
+- **Industry:** I lead foundation models at Tochka: large language models, automatic speech recognition and OCR.
 - **Research:** motion deblurring and real-time video restoration, quality metrics for restored video, and honest
   benchmarking of restoration networks. Currently also working on forensics of AI-edited content in video.
 - **Benchmarks:** [deblurring.io](https://deblurring.io), 105 deblurring methods run from their released weights under
@@ -40,6 +41,16 @@
   *arXiv 2023* · [arXiv](https://arxiv.org/abs/2303.06657) · [Code](https://github.com/egorchistov/color-transfer)
 
 ## Projects
+
+**At Tochka**
+
+| Project | What it is |
+|---|---|
+| LLM | Foundation large language models |
+| ASR | Automatic speech recognition |
+| OCR | Optical character recognition |
+
+**Research and open source**
 
 | Project | What it is |
 |---|---|
